@@ -252,9 +252,12 @@ section { display: grid; gap: var(--sp-5); padding-top: var(--sp-16); }
 .now { background: var(--bg-brand-soft); border-radius: var(--r-xl); padding: var(--sp-6); display: grid; gap: var(--sp-4); }
 .now-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
 @media (max-width: 720px) { .now-grid { grid-template-columns: 1fr; } }
-.prod { background: var(--bg-surface); border-radius: var(--r-lg); padding: var(--sp-4) var(--sp-5); display: grid; gap: var(--sp-1); }
+.prod { background: var(--bg-surface); border-radius: var(--r-lg); padding: var(--sp-4) var(--sp-5); display: grid; gap: var(--sp-1); align-content: start; }
 .prod p { color: var(--fg-secondary); font: var(--t7); }
 .prod a { font: var(--t8); font-weight: 600; }
+.now-group { grid-column: 1 / -1; font: var(--t8); font-weight: 600; letter-spacing: 0.04em; color: var(--fg-brand); margin-top: var(--sp-3); }
+.now-group:first-child { margin-top: 0; }
+.prod--wide { grid-column: 1 / -1; }
 
 /* 걸어온 길 */
 .tl { list-style: none; margin: 0; padding: 0; display: grid; }
@@ -422,12 +425,15 @@ footer { padding-top: var(--sp-10); color: var(--fg-muted); font: var(--t8); dis
           <h2 id="h-now">지금 운영하는 제품과 서비스</h2>
         </div>
         <div class="now-grid">
+          <p class="now-group">제조 현장</p>
           <div class="prod"><h3>LightMES</h3><p>정밀부품 제조사에서 운영 중인 웹 기반 생산관리 시스템이에요. 수입검사·LOT 추적·공정 검사·설비 이력까지 다뤄요.</p></div>
-          <div class="prod"><h3>LightERP</h3><p>무역·수입 기업용 경량 ERP예요. 재고(LOT)·B/L별 정산·외화 환산·발주(PO)까지 운영 중이에요.</p></div>
-          <div class="prod"><h3>LightCall</h3><p>통화 중에 짧은 링크 하나로 고객 휴대폰에 상담 화면을 여는 보이는 ARS예요. 상품 제안·질문·정보 입력을 통화하면서 화면으로 이어가요.</p></div>
           <div class="prod"><h3>스마트팩토리 통합 플랫폼</h3><p>문서표준·인증·시스템·AX·안전을 한곳에서 관리하는 제조 현장용 플랫폼을 준비하고 있어요.</p></div>
-          <div class="prod"><h3>나의 기술고문 아저씨</h3><p>개발자 없는 1~10인 회사 대표님을 위한 전화 중심 장기 기술고문 서비스예요.</p><a href="https://yahr.github.io/MyTechUncle/" target="_blank" rel="noopener">서비스 보기</a></div>
+          <p class="now-group">무역·수입</p>
+          <div class="prod prod--wide"><h3>LightERP</h3><p>무역·수입 기업용 경량 ERP예요. 재고(LOT)·B/L별 정산·외화 환산·발주(PO)까지 운영 중이에요.</p></div>
+          <p class="now-group">고객 상담 · 브랜드 · 기술고문</p>
+          <div class="prod"><h3>LightCall</h3><p>통화 중에 짧은 링크 하나로 고객 휴대폰에 상담 화면을 여는 보이는 ARS예요. 상품 제안·질문·정보 입력을 통화하면서 화면으로 이어가요.</p></div>
           <div class="prod"><h3>SignalB</h3><p>업체마다 브랜드가 흩어지는 스몰 브랜드의 고충을 풀어요. 로고·사진·서체 같은 브랜드 자산은 DAM에 모아 업체에 링크 하나로 보내고, 리뷰·SNS 반응에서 마켓 신호를 읽어요.</p><a href="https://signalb.kr" target="_blank" rel="noopener">서비스 보기</a></div>
+          <div class="prod"><h3>나의 기술고문 아저씨</h3><p>개발자 없는 1~10인 회사 대표님을 위한 전화 중심 장기 기술고문 서비스예요.</p><a href="https://yahr.github.io/MyTechUncle/" target="_blank" rel="noopener">서비스 보기</a></div>
         </div>
       </div>
     </section>
